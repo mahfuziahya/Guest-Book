@@ -1,0 +1,32 @@
+body {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+.card {
+  border-radius: 8px;
+}
+.list-group-item {
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.message-name {
+  font-weight: bold;
+  color: #0d6efd;
+}
+.footer {
+  background-color: #727985;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+.cuntom-navbar {
+  background-color: #0d6efd;
+}
+.class sosial-icons {
+  color: #f9fbfc;
+  font-size: 100px;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
